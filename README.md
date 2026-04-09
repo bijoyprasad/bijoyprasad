@@ -27,7 +27,7 @@
 
 > *Impact-driven Senior Android Developer with **9+ years** of experience building production-grade apps. Strong focus on app stability, performance, and modern Android architecture.*
 
-- 🏢 Currently: **SDE-2 @ Plantix Agritech India Pvt. Ltd.**
+- 🏢 Psoition: **SDE-2**
 - 📍 Based in **Kolkata, West Bengal, India**
 - 📱 Specialized in **Kotlin · Jetpack Compose · Kotlin Multiplatform (KMP)**
 
